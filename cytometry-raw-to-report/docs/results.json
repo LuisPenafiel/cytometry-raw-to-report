@@ -1,0 +1,164 @@
+{
+  "agreement": {
+    "tube_2": {
+      "model_f1": {
+        "CD4 T": 0.996,
+        "CD8 T": 0.995,
+        "Other T": 0.897,
+        "CD3- lymphocytes": 0.992,
+        "Excluded": 0.997
+      },
+      "rules_f1": {
+        "CD4 T": 0.983,
+        "CD8 T": 0.959,
+        "Other T": 0.533,
+        "CD3- lymphocytes": 0.94,
+        "Excluded": 0.978
+      },
+      "model_difference": {
+        "CD3+ (% of lymphocytes)": 0.01,
+        "CD4+ (% of CD3+)": 0.17,
+        "CD8+ (% of CD3+)": 0.14,
+        "CD4/CD8 ratio": -0.0
+      },
+      "rules_difference": {
+        "CD3+ (% of lymphocytes)": -0.77,
+        "CD4+ (% of CD3+)": -0.85,
+        "CD8+ (% of CD3+)": -2.35,
+        "CD4/CD8 ratio": 0.1
+      },
+      "unsure_percent": 0.28,
+      "correct_when_sure": 99.6,
+      "correct_when_unsure": 54.0
+    },
+    "tube_3": {
+      "model_f1": {
+        "CD4 T": 0.994,
+        "CD8 T": 0.993,
+        "Other T": 0.871,
+        "CD3- lymphocytes": 0.991,
+        "Excluded": 0.996
+      },
+      "rules_f1": {
+        "CD4 T": 0.978,
+        "CD8 T": 0.952,
+        "Other T": 0.526,
+        "CD3- lymphocytes": 0.931,
+        "Excluded": 0.976
+      },
+      "model_difference": {
+        "CD3+ (% of lymphocytes)": 0.02,
+        "CD4+ (% of CD3+)": 0.24,
+        "CD8+ (% of CD3+)": 0.09,
+        "CD4/CD8 ratio": 0.0
+      },
+      "rules_difference": {
+        "CD3+ (% of lymphocytes)": -0.58,
+        "CD4+ (% of CD3+)": -0.67,
+        "CD8+ (% of CD3+)": -2.45,
+        "CD4/CD8 ratio": 0.11
+      },
+      "unsure_percent": 0.3,
+      "correct_when_sure": 99.5,
+      "correct_when_unsure": 52.1
+    }
+  },
+  "detector_gain": {
+    "gain": [
+      0.1,
+      0.15,
+      0.25,
+      0.5,
+      1,
+      2,
+      4,
+      10
+    ],
+    "Model, fixed scale": [
+      0.419,
+      0.856,
+      0.98,
+      0.989,
+      0.996,
+      0.977,
+      0.966,
+      0.962
+    ],
+    "Model, aligned to each tube": [
+      0.976,
+      0.977,
+      0.979,
+      0.995,
+      0.993,
+      0.992,
+      0.992,
+      0.993
+    ],
+    "Rules, no training": [
+      0.983,
+      0.983,
+      0.983,
+      0.983,
+      0.983,
+      0.983,
+      0.983,
+      0.983
+    ]
+  },
+  "simulated_clone": {
+    "clone_percent_of_b": [
+      0,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      50.0
+    ],
+    "tubes_per_point": 40,
+    "Ratio in CD5+ B cells": [
+      0.0,
+      0.0,
+      0.0,
+      40.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "Ratio in all B cells": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.5,
+      77.5,
+      100.0
+    ]
+  },
+  "spectral_error": {
+    "Conventional": {
+      "Dye 1": 670.0,
+      "Dye 2": 448.0,
+      "Dye 3": 360.0,
+      "Dye 4": 120.0
+    },
+    "Spectral, no autofluorescence": {
+      "Dye 1": 807.0,
+      "Dye 2": 306.0,
+      "Dye 3": 328.0,
+      "Dye 4": 77.0
+    },
+    "Spectral, with autofluorescence": {
+      "Dye 1": 110.0,
+      "Dye 2": 171.0,
+      "Dye 3": 162.0,
+      "Dye 4": 52.0
+    }
+  }
+}
